@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Metaheuristic Optimization for a Real-World Problem
 
 This project applies Genetic Algorithm (GA) and Ant Colony Optimization (ACO) to solve a real-world Traveling Salesman Problem (TSP) instance using the eil76 dataset from TSPLIB. The work follows the CS1463 project requirements and the methodology described in our proposal.
@@ -100,3 +101,7 @@ Open and run the notebook.
 
 ### Option 2: Local Python Script
 Ensure `eil76.tsp` is in the same directory, then run:
+=======
+# Metaheuristic-optimization-for-a-real-world-problem
+Ant Colony Optimization and Genetic Algorithm
+>>>>>>> 98ef4fb74d0588b8740a1e6c708a3567dc720df4
